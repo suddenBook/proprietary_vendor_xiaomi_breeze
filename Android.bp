@@ -1,0 +1,15 @@
+//
+// Automatically generated file. DO NOT MODIFY
+//
+
+soong_namespace {
+    imports: [
+        "device/xiaomi/breeze",
+        "hardware/qcom-caf/sm8450-6.6",
+        "hardware/qcom-caf/wlan",
+        "hardware/xiaomi",
+        "vendor/qcom/opensource/commonsys-intf/display",
+        "vendor/qcom/opensource/commonsys/display",
+        "vendor/qcom/opensource/dataservices",
+    ],
+}

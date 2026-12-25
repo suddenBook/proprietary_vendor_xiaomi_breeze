@@ -70,6 +70,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/breeze/proprietary/vendor/etc/display/qdcm_calib_data_xiaomi_n19_42_03_0b_fhd_dsc_video_dsi_panel.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_xiaomi_n19_42_03_0b_fhd_dsc_video_dsi_panel.json \
     vendor/xiaomi/breeze/proprietary/vendor/etc/display/qdcm_calib_data_xiaomi_n19_42_03_0d_fhd_dsc_video_dsi_panel.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_xiaomi_n19_42_03_0d_fhd_dsc_video_dsi_panel.json \
     vendor/xiaomi/breeze/proprietary/vendor/etc/dpm_vndr/vendor.dpm.conf:$(TARGET_COPY_OUT_VENDOR)/etc/dpm_vndr/vendor.dpm.conf \
+    vendor/xiaomi/breeze/proprietary/vendor/etc/faceunlock/license.txt:$(TARGET_COPY_OUT_VENDOR)/etc/faceunlock/license.txt \
     vendor/xiaomi/breeze/proprietary/vendor/etc/gpfspath_oem_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gpfspath_oem_config.xml \
     vendor/xiaomi/breeze/proprietary/vendor/etc/gps.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gps.conf \
     vendor/xiaomi/breeze/proprietary/vendor/etc/init/android.hardware.bluetooth@aidl-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@aidl-service-qti.rc \
@@ -688,6 +689,7 @@ PRODUCT_PACKAGES += \
     libssc_default_listener \
     libssd \
     libstandbyfeature \
+    libstfaceunlockppl \
     libswregistrationalgo \
     libsynergy_loc_api \
     libsynx \
